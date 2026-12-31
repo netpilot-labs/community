@@ -6,7 +6,7 @@
 [![Status](https://img.shields.io/website?url=https%3A%2F%2Fstatus.netpilot.io&label=status)](https://status.netpilot.io)
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fnetpilot.io&label=netpilot.io)](https://www.netpilot.io)
 
-This repo is the central place to report bugs, request features, and discuss anything related to [NetPilot](https://www.netpilot.io) — the AI-powered network lab platform.
+This repo is the central place to report bugs, request features, and discuss anything related to [NetPilot](https://www.netpilot.io), AI for enterprise network engineering: test changes, migrations and new designs on a real multi-vendor lab of your network before they reach production.
 
 ## How to participate
 
